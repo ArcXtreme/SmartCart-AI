@@ -1,0 +1,8 @@
+node_modules/
+dist/
+target/
+.m2/
+data/
+*.log
+.env
+.DS_Store
